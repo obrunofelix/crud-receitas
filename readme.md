@@ -1,0 +1,4 @@
+- [ ] CRUD com alimentos
+- [ ] Conectar IA Hugging Face para criar receitas com os alimentos cadastrados
+- [ ] Usar Laravel como back-end
+- [ ] Front-end com qualquer
